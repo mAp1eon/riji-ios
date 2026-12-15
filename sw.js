@@ -1,7 +1,7 @@
 // This cache contains only the static files listed by the build. All GitHub,
 // DeepSeek, images, user files and data stay outside this handler.
 const cacheRoot='riji-iphone-shell:'+self.registration.scope+'@'
-const cacheName=cacheRoot+'1676d3a6b0f59fc6c77a9f51'
+const cacheName=cacheRoot+'bc82c8b56d3ca915837b7b8c'
 const files=["app.js","apple-touch-icon.png","icon-192.png","icon-512.png","index.html","manifest.webmanifest","mark.svg","notice.txt","recorder.js","screen.css"].map(name=>new URL(name,self.registration.scope).href)
 const allowed=new Set(files)
 self.addEventListener('install',e=>e.waitUntil((async()=>{
