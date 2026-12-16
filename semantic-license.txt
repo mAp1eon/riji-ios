@@ -1,0 +1,17 @@
+日积 · 中文语义检索词表
+
+semantic-zh.bin 是 fastText 中文词向量的独立改编文件。保留部分高频和专题词，向量经过中心化、主成分降维和四位量化。该词表以与源数据相同的 CC BY-SA 3.0 许可提供。
+
+Source: fastText Chinese pre-trained word vectors, Common Crawl and Wikipedia.
+https://fasttext.cc/docs/en/crawl-vectors.html
+https://dl.fbaipublicfiles.com/fasttext/vectors-crawl/cc.zh.300.vec.gz
+
+Edouard Grave, Piotr Bojanowski, Prakhar Gupta, Armand Joulin, Tomas Mikolov.
+Learning Word Vectors for 157 Languages. LREC, 2018.
+https://arxiv.org/abs/1802.06893
+
+Changes by the 日积 project: vocabulary subset, centering, PCA projection to
+192 dimensions and 4-bit quantization. This separate data file is shared
+under the Creative Commons Attribution-ShareAlike 3.0 Unported License.
+https://creativecommons.org/licenses/by-sa/3.0/
+https://creativecommons.org/licenses/by-sa/3.0/legalcode
